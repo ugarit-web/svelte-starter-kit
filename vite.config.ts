@@ -20,8 +20,11 @@ export default defineConfig({
             input: ['resources/css/app.css', 'resources/js/app.ts'],
             refresh: true,
             fonts: [
-                bunny('Cairo', {
-                    weights: [400, 500, 600, 700],
+                bunny('IBM Plex Sans Arabic', {
+                    weights: [300, 400, 500, 600, 700],
+                }),
+                bunny('IBM Plex Sans', {
+                    weights: [300, 400, 500, 600, 700],
                 }),
             ],
         }),
